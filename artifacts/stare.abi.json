@@ -1,0 +1,437 @@
+{
+  "ctor": {
+    "params": [],
+    "kwparams": {}
+  },
+  "methods": {
+    "adjudicate": {
+      "params": [
+        [
+          "case_no",
+          "int"
+        ]
+      ],
+      "kwparams": {},
+      "readonly": false,
+      "ret": "null",
+      "payable": false
+    },
+    "answer_case": {
+      "params": [
+        [
+          "case_no",
+          "int"
+        ],
+        [
+          "answer",
+          "string"
+        ]
+      ],
+      "kwparams": {},
+      "readonly": false,
+      "ret": "null",
+      "payable": false
+    },
+    "appeal": {
+      "params": [
+        [
+          "case_no",
+          "int"
+        ],
+        [
+          "article",
+          "int"
+        ],
+        [
+          "argument",
+          "string"
+        ]
+      ],
+      "kwparams": {},
+      "readonly": false,
+      "ret": "null",
+      "payable": false
+    },
+    "certify_code": {
+      "params": [
+        [
+          "code_id",
+          "string"
+        ]
+      ],
+      "kwparams": {},
+      "readonly": false,
+      "ret": "null",
+      "payable": false
+    },
+    "deposit_credit": {
+      "params": [],
+      "kwparams": {},
+      "readonly": false,
+      "ret": "int",
+      "payable": true
+    },
+    "docket_case": {
+      "params": [
+        [
+          "case_no",
+          "int"
+        ]
+      ],
+      "kwparams": {},
+      "readonly": false,
+      "ret": "null",
+      "payable": false
+    },
+    "expire": {
+      "params": [
+        [
+          "case_no",
+          "int"
+        ]
+      ],
+      "kwparams": {},
+      "readonly": false,
+      "ret": "null",
+      "payable": false
+    },
+    "file_case": {
+      "params": [
+        [
+          "issuer",
+          "string"
+        ],
+        [
+          "code_id",
+          "string"
+        ],
+        [
+          "facts",
+          "string"
+        ],
+        [
+          "evidence_url",
+          "string"
+        ],
+        [
+          "requested_wei",
+          "int"
+        ]
+      ],
+      "kwparams": {},
+      "readonly": false,
+      "ret": "int",
+      "payable": false
+    },
+    "finalize": {
+      "params": [
+        [
+          "case_no",
+          "int"
+        ]
+      ],
+      "kwparams": {},
+      "readonly": false,
+      "ret": "null",
+      "payable": false
+    },
+    "get_accounting": {
+      "params": [],
+      "kwparams": {},
+      "readonly": true,
+      "ret": "dict"
+    },
+    "get_available_credit": {
+      "params": [
+        [
+          "owner",
+          "string"
+        ]
+      ],
+      "kwparams": {},
+      "readonly": true,
+      "ret": "int"
+    },
+    "get_binding_precedents": {
+      "params": [
+        [
+          "issuer",
+          "string"
+        ],
+        [
+          "code_id",
+          "string"
+        ],
+        [
+          "article",
+          "int"
+        ]
+      ],
+      "kwparams": {},
+      "readonly": true,
+      "ret": "array"
+    },
+    "get_case": {
+      "params": [
+        [
+          "case_no",
+          "int"
+        ]
+      ],
+      "kwparams": {},
+      "readonly": true,
+      "ret": "dict"
+    },
+    "get_claimant_case": {
+      "params": [
+        [
+          "issuer",
+          "string"
+        ],
+        [
+          "code_id",
+          "string"
+        ],
+        [
+          "claimant",
+          "string"
+        ]
+      ],
+      "kwparams": {},
+      "readonly": true,
+      "ret": "int"
+    },
+    "get_code": {
+      "params": [
+        [
+          "issuer",
+          "string"
+        ],
+        [
+          "code_id",
+          "string"
+        ]
+      ],
+      "kwparams": {},
+      "readonly": true,
+      "ret": "dict"
+    },
+    "get_info": {
+      "params": [],
+      "kwparams": {},
+      "readonly": true,
+      "ret": "dict"
+    },
+    "get_precedent": {
+      "params": [
+        [
+          "precedent_id",
+          "int"
+        ]
+      ],
+      "kwparams": {},
+      "readonly": true,
+      "ret": "dict"
+    },
+    "hear_appeal": {
+      "params": [
+        [
+          "case_no",
+          "int"
+        ]
+      ],
+      "kwparams": {},
+      "readonly": false,
+      "ret": "null",
+      "payable": false
+    },
+    "list_cases": {
+      "params": [
+        [
+          "issuer",
+          "string"
+        ],
+        [
+          "code_id",
+          "string"
+        ],
+        [
+          "offset",
+          "int"
+        ],
+        [
+          "limit",
+          "int"
+        ]
+      ],
+      "kwparams": {},
+      "readonly": true,
+      "ret": "array"
+    },
+    "list_codes": {
+      "params": [
+        [
+          "offset",
+          "int"
+        ],
+        [
+          "limit",
+          "int"
+        ]
+      ],
+      "kwparams": {},
+      "readonly": true,
+      "ret": "array"
+    },
+    "list_precedents": {
+      "params": [
+        [
+          "issuer",
+          "string"
+        ],
+        [
+          "code_id",
+          "string"
+        ],
+        [
+          "article",
+          "int"
+        ],
+        [
+          "offset",
+          "int"
+        ],
+        [
+          "limit",
+          "int"
+        ]
+      ],
+      "kwparams": {},
+      "readonly": true,
+      "ret": "array"
+    },
+    "publish_code": {
+      "params": [
+        [
+          "code_id",
+          "string"
+        ],
+        [
+          "title",
+          "string"
+        ],
+        [
+          "articles_json",
+          "string"
+        ],
+        [
+          "max_award_wei",
+          "int"
+        ],
+        [
+          "filing_bond_wei",
+          "int"
+        ],
+        [
+          "reserve_wei",
+          "int"
+        ],
+        [
+          "answer_window",
+          "int"
+        ],
+        [
+          "appeal_window",
+          "int"
+        ],
+        [
+          "notice_period",
+          "int"
+        ]
+      ],
+      "kwparams": {},
+      "readonly": false,
+      "ret": "string",
+      "payable": false
+    },
+    "reply_appeal": {
+      "params": [
+        [
+          "case_no",
+          "int"
+        ],
+        [
+          "reply",
+          "string"
+        ]
+      ],
+      "kwparams": {},
+      "readonly": false,
+      "ret": "null",
+      "payable": false
+    },
+    "retire_code": {
+      "params": [
+        [
+          "code_id",
+          "string"
+        ]
+      ],
+      "kwparams": {},
+      "readonly": false,
+      "ret": "null",
+      "payable": false
+    },
+    "top_up_reserve": {
+      "params": [
+        [
+          "code_id",
+          "string"
+        ],
+        [
+          "amount_wei",
+          "int"
+        ]
+      ],
+      "kwparams": {},
+      "readonly": false,
+      "ret": "null",
+      "payable": false
+    },
+    "withdraw_case": {
+      "params": [
+        [
+          "case_no",
+          "int"
+        ]
+      ],
+      "kwparams": {},
+      "readonly": false,
+      "ret": "null",
+      "payable": false
+    },
+    "withdraw_credit": {
+      "params": [],
+      "kwparams": {},
+      "readonly": false,
+      "ret": "null",
+      "payable": false
+    },
+    "withdraw_reserve": {
+      "params": [
+        [
+          "code_id",
+          "string"
+        ],
+        [
+          "amount_wei",
+          "int"
+        ]
+      ],
+      "kwparams": {},
+      "readonly": false,
+      "ret": "null",
+      "payable": false
+    }
+  }
+}
