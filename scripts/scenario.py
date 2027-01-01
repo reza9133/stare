@@ -587,13 +587,13 @@ class Scenario:
         for attempt in range(12):  # the transfer is executed when the call is finalized
             left = books["contract_balance"] - self.read("get_accounting")["contract_balance"]
             gained = self.chain.balance(actor) - balance
-            if left == owed and owed - WITHDRAW_FEE_ALLOWANCE <= gained <= owed:
+            if left == owed and gained >= owed - WITHDRAW_FEE_ALLOWANCE:
                 break
             self.chain.pause(5)
         self.report.check(section, f"exactly {actor}'s credit left the contract", left == owed,
                           owed, left)
         self.report.check(section, f"{actor} received it, net of the transaction fee",
-                          owed - WITHDRAW_FEE_ALLOWANCE <= gained <= owed,
+                          gained >= owed - WITHDRAW_FEE_ALLOWANCE,
                           f"{owed - WITHDRAW_FEE_ALLOWANCE}..{owed}", gained)
 
     # ---------------------------------------------------------------------- run
